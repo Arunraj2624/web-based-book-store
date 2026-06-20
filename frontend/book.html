@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Books - Book Store</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">📚 Book Store</div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="book.html" class="active">Books</a>
+                <a href="cart.html">Cart <span id="cart-count" class="cart-badge">0</span></a>
+                <a href="login.html">Login</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="search-filter">
+            <input type="text" id="searchInput" placeholder="Search books..." class="search-box">
+            <select id="categoryFilter" class="filter-select">
+                <option value="">All Categories</option>
+                <option value="fiction">Fiction</option>
+                <option value="science">Science</option>
+                <option value="history">History</option>
+                <option value="biography">Biography</option>
+                <option value="technology">Technology</option>
+            </select>
+        </div>
+
+        <div class="books-grid" id="booksContainer">
+            <!-- Books will be populated here by JavaScript -->
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Book Store. All rights reserved.</p>
+    </footer>
+
+    <script src="js/books.js"></script>
+</body>
+</html>
